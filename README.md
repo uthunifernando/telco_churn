@@ -9,10 +9,10 @@ File: `data/WA_Fn-UseC_-Telco-Customer-Churn.csv`
 
 ## Project structure
     telco_churn/
-    ├── data/         # dataset
-    ├── notebooks/    # churn_prediction_complete.ipynb
-    ├── images/       # generated plots
-    ├── results/      # metrics, tuning results, saved model
+    ├── data/         
+    ├── notebooks/    
+    ├── images/       
+    ├── results/     
     └── requirements.txt
 
 ## Setup
@@ -37,9 +37,3 @@ evaluation, threshold tuning, interpretation, fairness audit, drift monitoring.
 Selected model: Random Forest (best cross-validated ROC-AUC), with
 n_estimators=500, max_depth=8, min_samples_leaf=5, max_features=log2,
 class_weight=balanced. Tuned decision threshold: 0.545.
-
-## Author
-[Your name], [Student ID]
-
-## GenAI acknowledgement
-[Paste the template from page 11 of the coursework brief and fill it in]
